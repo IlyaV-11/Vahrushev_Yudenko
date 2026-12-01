@@ -1,0 +1,535 @@
+{
+  "collections": [
+    "Ai",
+    "Explainer",
+    "Reels",
+    "iGaming"
+  ],
+  "projects": [
+    {
+      "collection": "Ai",
+      "name": "PM",
+      "slug": "pm",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/ai/pm.mp4",
+          "poster": "media/posters/ai/pm.jpg",
+          "width": 270,
+          "height": 480,
+          "duration": 15.2,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228486962"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Trady",
+      "slug": "trady",
+      "videos": [
+        {
+          "label": "Film 01",
+          "src": "media/videos/explainer/trady-01.mp4",
+          "poster": "media/posters/explainer/trady-01.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 59.57,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488012"
+        },
+        {
+          "label": "Film 02",
+          "src": "media/videos/explainer/trady-02.mp4",
+          "poster": "media/posters/explainer/trady-02.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 39.82,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488106"
+        },
+        {
+          "label": "Film 03",
+          "src": "media/videos/explainer/trady-03.mp4",
+          "poster": "media/posters/explainer/trady-03.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 30.9,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488119"
+        },
+        {
+          "label": "Film 04",
+          "src": "media/videos/explainer/trady-04.mp4",
+          "poster": "media/posters/explainer/trady-04.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 12.33,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488155"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "WagmiHub",
+      "slug": "wagmihub",
+      "videos": [
+        {
+          "label": "Film 01",
+          "src": "media/videos/explainer/wagmihub-01.mp4",
+          "poster": "media/posters/explainer/wagmihub-01.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 37.82,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488684"
+        },
+        {
+          "label": "Film 02",
+          "src": "media/videos/explainer/wagmihub-02.mp4",
+          "poster": "media/posters/explainer/wagmihub-02.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 45.84,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488736"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Overknights",
+      "slug": "overknights",
+      "videos": [
+        {
+          "label": "Film 01",
+          "src": "media/videos/explainer/overkhights-01.mp4",
+          "poster": "media/posters/explainer/overkhights-01.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 55.7,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488324"
+        },
+        {
+          "label": "Film 02",
+          "src": "media/videos/explainer/overkhights-02.mp4",
+          "poster": "media/posters/explainer/overkhights-02.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 76.16,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488801"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "PariMatch",
+      "slug": "parimatch",
+      "videos": [
+        {
+          "label": "16:9 adaptation",
+          "src": "media/videos/explainer/parimatch-16x9.mp4",
+          "poster": "media/posters/explainer/parimatch-16x9.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 77.0,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487731"
+        },
+        {
+          "label": "Original format",
+          "src": "media/videos/explainer/parimatch.mp4",
+          "poster": "media/posters/explainer/parimatch.jpg",
+          "width": 270,
+          "height": 480,
+          "duration": 77.0,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487632"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "TON+",
+      "slug": "ton",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/ton.mp4",
+          "poster": "media/posters/explainer/ton.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 60.5,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488541"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "4FUN",
+      "slug": "4fun",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/4fun.mp4",
+          "poster": "media/posters/explainer/4fun.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 44.92,
+          "fps": 15,
+          "hasAudio": true
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Bybit",
+      "slug": "bybit",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/bybit.mp4",
+          "poster": "media/posters/explainer/bybit.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 40.05,
+          "fps": 15,
+          "hasAudio": false,
+          "vimeoId": "1228488204"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "CyberFund",
+      "slug": "cyberfund",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/cyberfund.mp4",
+          "poster": "media/posters/explainer/cyberfund.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 95.02,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487454"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "DeadKing",
+      "slug": "deadking",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/deadking.mp4",
+          "poster": "media/posters/explainer/deadking.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 73.3,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488242"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Dollum",
+      "slug": "dollum",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/dollum.mp4",
+          "poster": "media/posters/explainer/dollum.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 55.55,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487450"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Envy",
+      "slug": "envy",
+      "videos": [
+        {
+          "label": "Film 01",
+          "src": "media/videos/explainer/envy-01.mp4",
+          "poster": "media/posters/explainer/envy-01.jpg",
+          "width": 270,
+          "height": 270,
+          "duration": 82.15,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487451"
+        },
+        {
+          "label": "Film 02",
+          "src": "media/videos/explainer/envy-02.mp4",
+          "poster": "media/posters/explainer/envy-02.jpg",
+          "width": 270,
+          "height": 480,
+          "duration": 92.4,
+          "fps": 15,
+          "hasAudio": true
+        },
+        {
+          "label": "Film 03",
+          "src": "media/videos/explainer/envy-03.mp4",
+          "poster": "media/posters/explainer/envy-03.jpg",
+          "width": 270,
+          "height": 480,
+          "duration": 61.95,
+          "fps": 15,
+          "hasAudio": true
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Mirage",
+      "slug": "mirage",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/mirage.mp4",
+          "poster": "media/posters/explainer/mirage.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 53.08,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487453"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Monoprotocol",
+      "slug": "monoprotocol",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/monoprotocol.mp4",
+          "poster": "media/posters/explainer/monoprotocol.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 39.1,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488248"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Runner",
+      "slug": "runner",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/runner.mp4",
+          "poster": "media/posters/explainer/runner.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 61.77,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228490031"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Scade",
+      "slug": "scade",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/scade.mp4",
+          "poster": "media/posters/explainer/scade.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 42.9,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228490030"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "Sixr",
+      "slug": "sixr",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/sixr.mp4",
+          "poster": "media/posters/explainer/sixr.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 33.22,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488011"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "TextureBlue",
+      "slug": "textureblue",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/textureblue.mp4",
+          "poster": "media/posters/explainer/textureblue.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 32.98,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488502"
+        }
+      ]
+    },
+    {
+      "collection": "Explainer",
+      "name": "x1000",
+      "slug": "x1000",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/explainer/x1000.mp4",
+          "poster": "media/posters/explainer/x1000.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 40.95,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488183"
+        }
+      ]
+    },
+    {
+      "collection": "Reels",
+      "name": "Klik",
+      "slug": "klik",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/reels/klik.mp4",
+          "poster": "media/posters/reels/klik.jpg",
+          "width": 270,
+          "height": 480,
+          "duration": 20.05,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228489995"
+        }
+      ]
+    },
+    {
+      "collection": "iGaming",
+      "name": "AceBet",
+      "slug": "acebet",
+      "videos": [
+        {
+          "label": "AceBet",
+          "src": "media/videos/igaming/acebet.mp4",
+          "poster": "media/posters/igaming/acebet.jpg",
+          "width": 270,
+          "height": 480,
+          "duration": 15.0,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487224"
+        },
+        {
+          "label": "AceBet Vulcan",
+          "src": "media/videos/igaming/slot-vulcan.mp4",
+          "poster": "media/posters/igaming/slot-vulcan.jpg",
+          "width": 270,
+          "height": 480,
+          "duration": 15.0,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487222"
+        },
+        {
+          "label": "AceBet Aztec",
+          "src": "media/videos/igaming/aztec.mp4",
+          "poster": "media/posters/igaming/aztec.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 12.0,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487225"
+        },
+        {
+          "label": "AceBet Pharaoh",
+          "src": "media/videos/igaming/pharaoh.mp4",
+          "poster": "media/posters/igaming/pharaoh.jpg",
+          "width": 270,
+          "height": 270,
+          "duration": 15.02,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487274"
+        },
+        {
+          "label": "AceBet Explainer",
+          "src": "media/videos/explainer/video-4.mp4",
+          "poster": "media/posters/explainer/video-4.jpg",
+          "width": 270,
+          "height": 270,
+          "duration": 12.52,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228488178"
+        }
+      ]
+    },
+    {
+      "collection": "iGaming",
+      "name": "Sharp",
+      "slug": "sharp",
+      "videos": [
+        {
+          "label": "Film",
+          "src": "media/videos/igaming/sharp.mp4",
+          "poster": "media/posters/igaming/sharp.jpg",
+          "width": 480,
+          "height": 270,
+          "duration": 12.05,
+          "fps": 15,
+          "hasAudio": true,
+          "vimeoId": "1228487223"
+        }
+      ]
+    }
+  ]
+}
