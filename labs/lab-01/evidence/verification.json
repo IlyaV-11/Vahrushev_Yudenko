@@ -41,5 +41,10 @@
   "report_figures": 6,
   "tables_centered": true,
   "preserve_only_package_parts_unchanged": true,
-  "report_sha256": "ba7c5febaf48802171726b47e0ccc9a851da83a3dad7e6dc26d264d68b9205bc"
+  "report_sha256": "0f965f71b7c69ac1fbbde52e4b98f602a9c5b2ce8d9cef03bda22185aa5a760f",
+  "report_authors": [
+    "Вахрушев И.А.",
+    "Юденко И.В."
+  ],
+  "report_edited": "2026-12-01"
 }

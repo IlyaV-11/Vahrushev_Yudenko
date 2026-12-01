@@ -714,7 +714,7 @@ meta.append(s.save())
 # Семантическое описание для проверки соответствия трёх схем.
 manifest = {
     "system": "EduCloud",
-    "student": "Вахрушев И.А.",
+    "student": "Вахрушев И.А., Юденко И.В.",
     "group": "25-КМ-ИБ2",
     "diagrams": meta,
     "replicas": {

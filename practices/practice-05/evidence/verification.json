@@ -27,5 +27,10 @@
     "word/document.xml",
     "word/_rels/document.xml.rels"
   ],
-  "report_sha256": "02a10f260068d7675e47e576501cc360e2cfa59e0e4b6e80aba95feba11f34cf"
+  "report_sha256": "5fcbc9f4cd9dc14c332bdffd54fd6d0c3443c739c11d27de048ff92e17a5755c",
+  "report_authors": [
+    "Вахрушев И.А.",
+    "Юденко И.В."
+  ],
+  "report_edited": "2026-12-01"
 }
