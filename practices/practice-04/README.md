@@ -6,33 +6,32 @@ Apache Kafka, HAProxy, RabbitMQ. Вахрушев И.А., Юденко И.В., �
 
 Развёрнуты Kafka и Kafka UI, HAProxy, RabbitMQ и два FastAPI-приложения. Producer принимает HTTP-запросы, Consumer получает и обрабатывает заказы, уведомления и ошибки. Выполнены основная часть и все три самостоятельных задания.
 
-## Запуск на учебном Mac
+## Запуск
 
-В папке `Практическая 4` уже есть настроенная среда:
+Нужны Docker Engine/Desktop и Docker Compose. Из папки проекта выполнить:
 
-1. Двойной щелчок по `Запустить ПЗ4.command` запускает ВМ `sharay-messaging` и контейнеры.
-2. В Postman открыть коллекцию «Шарай ПЗ4 — Kafka HAProxy RabbitMQ» → Run → Local → Start run.
-3. Двойной щелчок по `Остановить ПЗ4.command` освобождает 4 ГБ памяти, сохраняя данные брокеров.
+```bash
+python3 -c 'import secrets; print("RABBITMQ_PASSWORD=" + secrets.token_hex(24))' > .env
+docker compose up -d --build
+docker compose ps -a
+```
 
-После изменения исходников в VS Code запустить `Обновить ПЗ4.command`: он копирует код в ВМ и пересобирает приложения. Код исполняется внутри Docker. GitLab из второй работы запускать не требуется.
+Пароль пользователя RabbitMQ `lab` задаётся в `.env`. Файл исключён из Git.
 
-| Интерфейс | Адрес на Mac |
+| Интерфейс | Локальный адрес |
 |---|---|
 | Kafka UI | <http://127.0.0.1:8088> |
 | Producer Swagger | <http://127.0.0.1:8020/docs> |
 | Consumer Swagger | <http://127.0.0.1:8021/docs> |
 | RabbitMQ Management | <http://127.0.0.1:15672> |
 
-Для RabbitMQ создан локальный пользователь `lab`; пароль находится в `.env` на учебном компьютере. Этот файл исключён из Git. Установка доступна на локальном компьютере, а не как публичный сервер.
+Для проверки импортировать `Messaging.postman_collection.json` в Postman
+и выполнить всю коллекцию по порядку через Run → Local → Start run.
 
-## Запуск проекта на другом компьютере
-
-Нужны Docker Engine/Desktop и Docker Compose. В папке проекта:
+Остановка контейнеров с сохранением данных брокеров:
 
 ```bash
-python3 -c 'import secrets; print("RABBITMQ_PASSWORD=" + secrets.token_hex(24))' > .env
-docker compose up -d --build
-docker compose ps -a
+docker compose down
 ```
 
 Контейнеры используют именованные тома для Kafka и RabbitMQ. При перезапуске Consumer его HTTP-списки в памяти очищаются, а данные брокеров и offsets остаются. Для новой проверки повторно запустить коллекцию Postman, публикующую новые сообщения.
